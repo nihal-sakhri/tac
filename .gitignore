@@ -109,3 +109,13 @@ tac_venv/
 .vscode/settings.json
 .DS_Store
 */tmp/*
+
+
+
+# Fichiers volumineux de Word2Vec
+tps/tp3/sents.txt
+tps/tp3/newspapers.model_*
+tps/tp3/newspapers.model_*.npy
+
+# Fichiers temporaires
+tps/tp3/temp\ data\ worcloud/
